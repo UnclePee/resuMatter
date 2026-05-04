@@ -1,0 +1,18 @@
+recipient:
+  company_name: "Target Company"
+  hiring_manager: "Hiring Manager Name"   # optional — falls back to "Hiring Team" if omitted
+  address: "Street Address, City, ST ZIP"
+
+sender:
+  name: "Your Full Name"
+  email: "your.email@example.com"
+  phone: "555-555-5555"
+
+letter_details:
+  date: "Month DD, YYYY"
+  role_applied_for: "Role Title"
+
+body_paragraphs:
+  - "Opening paragraph: state the role you are applying for and a one-line hook for why this company specifically (a project of theirs, a value, a recent announcement)."
+  - "Middle paragraph: one specific past achievement with quantified impact, framed in terms of the role's responsibilities. Keep it concrete; avoid generic adjectives."
+  - "Closing paragraph: ask for the conversation, thank the reader, and sign off."

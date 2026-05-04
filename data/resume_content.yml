@@ -1,0 +1,38 @@
+contact:
+  name: "Your Full Name"
+  email: "your.email@example.com"
+  phone: "555-555-5555"
+  location: "City, ST"
+  linkedin: "linkedin.com/in/yourhandle"
+  github: "github.com/yourhandle"
+
+professional_summary: "One- or two-sentence summary of your role, years of experience, and the kind of impact you are known for."
+
+technical_skills:
+  languages: ["Python", "JavaScript", "SQL"]
+  frameworks: ["FastAPI", "React", "Django"]
+  tools: ["Git", "Docker", "AWS", "PostgreSQL"]
+
+experience:
+  - company: "Company Name"
+    title: "Your Job Title"
+    location: "City, ST"
+    dates: "Jan 2024 - Present"
+    bullets:
+      - "Quantified achievement led with a strong action verb (e.g. \"Reduced API latency by 40% by ...\")."
+      - "Another bullet describing scope, technology used, and the measurable outcome."
+      - "Add as many bullets per role as you need; the layout flows automatically."
+
+  - company: "Previous Company"
+    title: "Previous Title"
+    location: "City, ST"
+    dates: "Jun 2021 - Dec 2023"
+    bullets:
+      - "Bullet describing a past achievement."
+      - "Bullet two."
+
+education:
+  - institution: "University Name"
+    degree: "B.S. Your Major"
+    graduation_date: "May 2021"
+    honors: "Cum Laude"     # optional — delete this line if not applicable
